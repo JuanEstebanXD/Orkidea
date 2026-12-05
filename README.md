@@ -2,12 +2,12 @@
 
 > ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
 
-**Encargo:** [Aire · Metro · Vías · Saber 11]
-**Equipo:** [@usuario1 (Capitán del repo) · @usuario2 (Domador de la IA) · @usuario3 (Analista) · @usuario4 (Anfitrión)]
+**Encargo:** [Metro]
+**Equipo:** [(@JuanEstebanXD) (Capitán del repo) · (@gutierrezsepulvedacarolina-pixel) (Domador de la IA) · (@jcgiraldo012) (Analista) · ((@C4loto)) (Anfitrión)]
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
-[¿Qué queríamos responder? Una sola pregunta, clara.]
+[¿Cuántos pasajeros se perdieron en 2020?]
 
 ## 💡 El hallazgo
 [La respuesta en una frase con su número. Ejemplo: "Un atropello tiene 7 veces más probabilidad de terminar con muertos que un choque."]
@@ -15,7 +15,7 @@
 ![Nuestro gráfico](modelo/[nombre-del-grafico].png)
 
 ## 🤖 El modelo
-- **Ruta:** [🌱 Semilla (Sheets) · 🌿 Brote (Python) · 🌳 Árbol]
+- **Ruta:** [· 🌿 Brote (Python)]
 - **Qué predice:** [...]
 - **Con qué pistas:** [...]
 - **Qué tan bien funciona:** [se equivoca en promedio ___ / su AUC es ___ / su R² es ___]
